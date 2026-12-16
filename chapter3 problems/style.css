@@ -1,0 +1,107 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #d70f64;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+header div:first-child {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+header div:last-child {
+    display: flex;
+    gap: 30px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: #ffd6e7;
+}
+
+/* Main Section */
+main {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 10%;
+    background-color: white;
+}
+
+/* Main Heading */
+main h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #d70f64;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+main p {
+    max-width: 750px;
+    font-size: 18px;
+    color: #666;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header div:last-child {
+        gap: 15px;
+    }
+
+    main div {
+        font-size: 27px;
+    }
+
+    main p {
+        font-size: 16px;
+    }
+}
